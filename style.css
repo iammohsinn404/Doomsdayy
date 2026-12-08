@@ -248,5 +248,38 @@ nav a:hover { color: var(--text);
 }
 
 .timeline p {
-    color: varff
+    color: var(--muted);
+}
+
+.timeline main-event::before {
+    background: var(--green);
+    border-color: var(--green);
+    box-shadow: 0 0 14px var(--green);
+}
+
+.timeline .main-event h3 {
+    color: var(--green);
+    font-size: 1.4rem;
+}
+
+footer {
+    padding: 2rem var(--space);
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+
+@media (max-width: 600px) {
+    body {
+        font-size: 1rem;
+    }
+    .films .tag {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {scroll-behavior: auto; }
 }
