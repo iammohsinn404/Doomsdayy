@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+    <title>DoomsDay - Watch List and Events</title>
+    <meta name="description" content="DoomsDay is a comprehensive guide to prepare for the upcoming Avengers: DoomsDay movie. It includes a watch list of essential Marvel movies and events leading up to the release and a live countdown.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="site-header">
+    <a class="brand" href="#">DoomsDay</a>
+        <nav aria-label="Main">
+            <a href="#home">Home</a>
+            <a href="#watchlist">Watch List</a>
+            <a href="#events">Events</a>
+            <a href="#about">About</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <h1>Get Ready for Avengers: DoomsDay!</h1>
+            <p class="lede">
+                Not sure where to start? Check out our curated watch list of essential Marvel movies leading up to the release of Avengers: DoomsDay. Stay updated with the latest events and countdowns to ensure you don't miss a moment of the action!
+            </p>
+
+            <div class="countdown"
+                role="timer"
+                aria-label="Time left until Avengers: DoomsDay release">
+                <h2>Countdown to Avengers: DoomsDay</h2>
+                <div id="countdown-timer">
+                    <span id="days">00</span> Days
+                    <span id="hours">00</span> Hours
+                    <span id="minutes">00</span> Minutes
+                    <span id="seconds">00</span> Seconds
+                </div>
+                <p  class="note" id="countdown-note">Stay tuned for the latest updates! <time datetime="2026-12-18">December 18, 2026</time> (in your local time).</p>
+                <a class="btn" href="#watchlist">View Watch List</a>
+        </section>
+
+        <section id="watchlist" class="watch-list">
+            <h2>The Watch List!</h2>
+            <p class="intro">Tick Each Movie as You Watch It! Must watch movies are the lead most directly into DoomsDay. Otherwise, you might miss out on the excitement! Optional films are also included for a complete viewing experience.</p>
+           
+            <div class="list-wrap">
+                <input type="radio" name="filter" id="filter-all" checked>
+                <input type="radio" name="filter" id="filter-must">
+                <input type="radio" name="filter" id="filter-optional">
+
+                <div class="filters" role="group" aria-label="Filter films">
+                    <label for="f-all">All</label>
+                    <label for="f-must">Must Watch</label>
+                    <label for="f-optional">Optional</label>
+            </div>
+        <ul class="films">
+          <li class="must"><input type="checkbox" id="f0"><label for="f0"><span class="t">X-Men</span><span class="y">2000</span></label><span class="tag">Must-watch</span></li>
+          <li class="must"><input type="checkbox" id="f1"><label for="f1"><span class="t">X2: X-Men United</span><span class="y">2003</span></label><span class="tag">Must-watch</span></li>
+          <li class="must"><input type="checkbox" id="f2"><label for="f2"><span class="t">Captain America: The First Avenger</span><span class="y">2011</span></label><span class="tag">Must-watch</span></li>
+          <li class="must"><input type="checkbox" id="f3"><label for="f3"><span class="t">The Avengers</span><span class="y">2012</span></label><span class="tag">Must-watch</span></li>
+          <li class="optional"><input type="checkbox" id="f4"><label for="f4"><span class="t">Captain America: The Winter Soldier</span><span class="y">2014</span></label></li>
+          <li class="optional"><input type="checkbox" id="f5"><label for="f5"><span class="t">Guardians of the Galaxy</span><span class="y">2014</span></label></li>
+          <li class="must"><input type="checkbox" id="f6"><label for="f6"><span class="t">Avengers: Age of Ultron</span><span class="y">2015</span></label><span class="tag">Must-watch</span></li>
+          <li class="must"><input type="checkbox" id="f7"><label for="f7"><span class="t">Captain America: Civil War</span><span class="y">2016</span></label><span class="tag">Must-watch</span></li>
+          <li class="must"><input type="checkbox" id="f8"><label for="f8"><span class="t">Thor: Ragnarok</span><span class="y">2017</span></label><span class="tag">Must-watch</span></li>
+          <li class="must"><input type="checkbox" id="f9"><label for="f9"><span class="t">Avengers: Infinity War</span><span class="y">2018</span></label><span class="tag">Must-watch</span></li>
+          <li class="must"><input type="checkbox" id="f10"><label for="f10"><span class="t">Avengers: Endgame</span><span class="y">2019</span></label><span class="tag">Must-watch</span></li>
+          <li class="optional"><input type="checkbox" id="f11"><label for="f11"><span class="t">Shang-Chi and the Legend of the Ten Rings</span><span class="y">2021</span></label></li>
+          <li class="must"><input type="checkbox" id="f12"><label for="f12"><span class="t">Spider-Man: No Way Home</span><span class="y">2021</span></label><span class="tag">Must-watch</span></li>
+          <li class="must"><input type="checkbox" id="f13"><label for="f13"><span class="t">Doctor Strange in the Multiverse of Madness</span><span class="y">2022</span></label><span class="tag">Must-watch</span></li>
+          <li class="must"><input type="checkbox" id="f14"><label for="f14"><span class="t">Black Panther: Wakanda Forever</span><span class="y">2022</span></label><span class="tag">Must-watch</span></li>
+          <li class="optional"><input type="checkbox" id="f15"><label for="f15"><span class="t">Ant-Man and the Wasp: Quantumania</span><span class="y">2023</span></label></li>
+          <li class="must"><input type="checkbox" id="f16"><label for="f16"><span class="t">Deadpool &amp; Wolverine</span><span class="y">2024</span></label><span class="tag">Must-watch</span></li>
+          <li class="optional"><input type="checkbox" id="f17"><label for="f17"><span class="t">Captain America: Brave New World</span><span class="y">2025</span></label></li>
+          <li class="optional"><input type="checkbox" id="f18"><label for="f18"><span class="t">Thunderbolts*</span><span class="y">2025</span></label></li>
+          <li class="must"><input type="checkbox" id="f19"><label for="f19"><span class="t">The Fantastic Four: First Steps</span><span class="y">2025</span></label><span class="tag">Must-watch</span></li>
+          <li class="optional"><input type="checkbox" id="f20"><label for="f20"><span class="t">Spider-Man: Brand New Day</span><span class="y">2026</span></label></li>
+        </ul>
+      </div>
+    </section>
+  
+  <body></body>
+</html>

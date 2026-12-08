@@ -1,0 +1,252 @@
+:root {
+  --bg: #0c1210;
+  --panel: #141c19;
+  --line: #24312c;
+  --green: #4fd18b;
+  --gold: #d4af37;
+  --text: #e8ece9;
+  --muted: #94a19a;
+  --display: "Cinzel", Georgia, serif;
+  --body: "Barlow", system-ui, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+body {
+    background: var(--bg);
+    color: var(--text);
+    font: 400 1rem var(--body);
+}
+a {color: inherit; }
+
+:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+h1, h2, h3 {
+    font-family: var(--display);
+    line-height: 1.2;
+}
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+h3 {
+    font-size: 1.2rem;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem 2rem;
+    padding: 1rem 2rem;
+    background: rgba(14, 24, 19, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand {
+    font: 700 1.4rem var(--display);
+    color: var(--green);
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    padding: 0.25rem 0;
+}
+nav a:hover { color: var(--text); 
+} 
+
+.hero {
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    max-width: 30rem;
+}
+
+.countdown {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.countdown div {
+    display: flex;
+    flex-direction: column;
+    max-width: 30rem;
+}
+
+.countdown span {
+    font: 700 1.5rem var(--display);
+    font-variant-numeric: tabular-nums;
+    color: var(--green);
+    text-shadow: 0 0 5px var(--green);
+}
+
+.countdown small {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 0.25rem;
+}
+
+.btn {
+    align-self: flex-start;
+    margin-top: 1.7rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    background: var(--gold);
+    color: var(--bg);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.btn:hover { 
+    background: var(--gold);
+}
+
+.list-wrap input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.filters label {
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+}
+
+.filters label:hover {
+    border-color: var(--green);
+}
+
+#filter-all:checked ~ .filters label[for="f-all"],
+#filter-must:checked ~ .filters label[for="f-must"],
+#filter-optional:checked ~ .filters label[for="f-optional"] {
+     outline: 3px solid var(--gold);
+     outline-offset: 3px;
+}
+
+#f-must:checked ~ .films .optional,
+#f-opt:checked  ~ .films .must { 
+    display: none; 
+}
+
+.films {
+    list-style: none;
+    border-top: 1px solid var(--line);
+}
+
+.films li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.films input {
+    flex: none;
+    width: 1.2rem;
+    height: 1.3rem;
+    accent-color: var(--green);
+    cursor: pointer;
+}
+
+.films label {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    flex: 1;
+    cursor: pointer;
+}
+
+.films .y {
+    color: var(--gold);
+    font-variant-numeric: tabular-nums;
+}
+
+.films .tag {
+    font-size: 1rem;
+    color: var(--green);
+    border: 1px solid var(--green);
+    border-radius: 99px;
+    padding: 0.1rem 0.5rem;
+    white-space: nowrap;
+}
+
+.films input:checked + label .tag {
+    color: var(--muted);
+    text-decoration: line-through;
+}
+
+.timeline {
+    list-style: none;
+    border-left: 1px solid var(--line);
+    margin: 2rem 0;
+}
+
+.timeline li {
+    position: relative;
+    padding: 0 0 2rem 2rem;
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: -0.6px;
+    top: 0.35rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 2px solid var(--muted);
+}
+
+.timeline time {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.timeline h3 {
+    margin: 0.15rem 0;
+}
+
+.timeline p {
+    color: var
+}
