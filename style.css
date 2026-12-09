@@ -6,6 +6,7 @@
   --gold: #d4af37;
   --text: #e8ece9;
   --muted: #94a19a;
+  --space: clamp(1rem, 5vw, 3rem);
   --display: "Cinzel", Georgia, serif;
   --wide: "Horizon", "Orbitron" , system-ui, sans-serif;
   --body: "Barlow", system-ui, sans-serif;
@@ -28,7 +29,7 @@ body {
 
 main section {
     max-width: 60rem;
-    margin: 0;
+    margin: 0 auto;
     padding: 4rem var(--space);
 }
 
@@ -166,6 +167,16 @@ nav a:hover {
   font-weight: 500;
 }
 
+@font-face {
+  font-family: 'Neo';
+  src: url('Neo.ttf') format('truetype');
+}
+
+.hero h2 {
+    font-size: 50px;
+    font-family: 'Neo', sans-serif;
+}
+
 .hero .lede {
   max-width: 38rem;
   margin-top: 0.5rem;
@@ -175,7 +186,8 @@ nav a:hover {
     margin-top: 1.5rem;
 
     font: 600 0.9rem var(--body);
-    letter-spacing: uppercase;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
     color: var(--gold);
 }
 .countdown {
@@ -191,7 +203,7 @@ nav a:hover {
     flex-direction: column;
     align-items: center;
 
-    max-width: 30rem;
+    max-width: clamp(4.5rem, 20vw, 9rem);
     padding: 0.75rem 0.5rem;
 
     background: rgba(20, 28, 25, 0.85);
@@ -218,7 +230,7 @@ nav a:hover {
 }
 
 .btn {
-    align-self: flex-start;
+    align-self: canter;
     margin-top: 1.5rem;
     padding: 0.7rem 1.4rem;
     border-radius: 4px;
@@ -266,9 +278,9 @@ nav a:hover {
     font-weight: 600;
 }
 
-#f-all:focus-visible  ~ .filters label[for="f-all"],
-#f-must:focus-visible ~ .filters label[for="f-must"],
-#f-opt:focus-visible  ~ .filters label[for="f-opt"] {
+#f-all:checked  ~ .filters label[for="f-all"],
+#f-must:checked ~ .filters label[for="f-must"],
+#f-opt:checked  ~ .filters label[for="f-opt"] {
   outline: 3px solid var(--gold);
   outline-offset: 3px;
 }
