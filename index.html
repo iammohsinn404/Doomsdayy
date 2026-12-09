@@ -11,7 +11,7 @@
     <meta name="description" content="DoomsDay is a comprehensive guide to prepare for the upcoming Avengers: DoomsDay movie. It includes a watch list of essential Marvel movies and events leading up to the release and a live countdown.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Barlow:wght@400;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 
 
     <link rel="stylesheet" href="style.css">
@@ -35,6 +35,10 @@
     <main>
 
         <section id="home" class="hero">
+            <p class="hero-word" aria-hidden="true">I AM DOOM!</p>
+            <img class="hero-doom" src="doom.jpg" alt="Doctor Doom" onerror="this.hidden = true">
+
+            <div class="hero-content">
             <h1>Get Ready for Avengers: DoomsDay!</h1>
             <p class="lede">
                 Not sure where to start? Check out our curated watch list of essential Marvel movies leading up to the release of Avengers: DoomsDay. Stay updated with the latest events and countdowns to ensure you don't miss a moment of the action!
@@ -43,25 +47,29 @@
             <div class="countdown"
                 role="timer"
                 aria-label="Time left until Avengers: DoomsDay release">
-                <h2>Countdown to Avengers: DoomsDay</h2>
-                <div id="countdown-timer">
-                    <span id="days">00</span> Days
-                    <span id="hours">00</span> Hours
-                    <span id="minutes">00</span> Minutes
-                    <span id="seconds">00</span> Seconds
-                </div>
-                <p  class="note" id="countdown-note">Stay tuned for the latest updates! <time datetime="2026-12-18">December 18, 2026</time> (in your local time).</p>
-                <a class="btn" href="#watchlist">View Watch List</a>
-        </section>
+                <h2 class="countdown-title">Countdown to Avengers: DoomsDay</h2>
+   
+                <div class="countdown" role="timer" aria-label="Time left until Avengers: DoomsDay release">
+                <div><span id="days">00</span><small>Days</small></div>
+                <div><span id="hours">00</span><small>Hours</small></div>
+                <div><span id="minutes">00</span><small>Minutes</small></div>
+                <div><span id="seconds">00</span><small>Seconds</small></div>
+             </div>
+             <p class="note" id="countdown-note">...</p>
+             <a class="btn" href="#watchlist">View Watch List</a>
+        </div>
+    </section>   
+     
+   
 
         <section id="watchlist" class="watch-list">
             <h2>The Watch List!</h2>
             <p class="intro">Tick Each Movie as You Watch It! Must watch movies are the lead most directly into DoomsDay. Otherwise, you might miss out on the excitement! Optional films are also included for a complete viewing experience.</p>
            
             <div class="list-wrap">
-                <input type="radio" name="filter" id="filter-all" checked>
-                <input type="radio" name="filter" id="filter-must">
-                <input type="radio" name="filter" id="filter-optional">
+                <input type="radio" name="filter" id="f-all" checked>
+                <input type="radio" name="filter" id="f-must">
+                <input type="radio" name="filter" id="f-opt">
 
                 <div class="filters" role="group" aria-label="Filter films">
                     <label for="f-all">All</label>
@@ -69,11 +77,11 @@
                     <label for="f-optional">Optional</label>
             </div>
         <ul class="films">
-          <li class="must"><input type="checkbox" id="f0"><label for="f0"><span class="t">X-Men</span><span class="y">2000</span></label><span class="tag">Must-watch</span></li>
+          <li class="must"><input type="checkbox" id="m0"><label for="m0"><span class="y">2000</span><span class="t">X-Men</span><span class="tag">Must watch</span></label></li>
           <li class="must"><input type="checkbox" id="f1"><label for="f1"><span class="t">X2: X-Men United</span><span class="y">2003</span></label><span class="tag">Must-watch</span></li>
           <li class="must"><input type="checkbox" id="f2"><label for="f2"><span class="t">Captain America: The First Avenger</span><span class="y">2011</span></label><span class="tag">Must-watch</span></li>
           <li class="must"><input type="checkbox" id="f3"><label for="f3"><span class="t">The Avengers</span><span class="y">2012</span></label><span class="tag">Must-watch</span></li>
-          <li class="optional"><input type="checkbox" id="f4"><label for="f4"><span class="t">Captain America: The Winter Soldier</span><span class="y">2014</span></label></li>
+          <li class="optional"><input type="checkbox" id="m4"><label for="m4"><span class="y">2014</span><span class="t">Captain America: The Winter Soldier</span><span class="tag">Optional</span></label></li>
           <li class="optional"><input type="checkbox" id="f5"><label for="f5"><span class="t">Guardians of the Galaxy</span><span class="y">2014</span></label></li>
           <li class="must"><input type="checkbox" id="f6"><label for="f6"><span class="t">Avengers: Age of Ultron</span><span class="y">2015</span></label><span class="tag">Must-watch</span></li>
           <li class="must"><input type="checkbox" id="f7"><label for="f7"><span class="t">Captain America: Civil War</span><span class="y">2016</span></label><span class="tag">Must-watch</span></li>
@@ -121,7 +129,9 @@
         <p class="intro">This is a fan-made site, built to help friends and families catch up before the movie. Its not a official Marvel or Desney Page you can change anything like your own.</p>
     </section>
     </main>
-    <footer
+    <footer>
+        <p>Fan Site. Its for The Hackclub. tickets, i hope they will like my efforts and the website.</p>
+    </footer>
   
   </body>
 </html>
