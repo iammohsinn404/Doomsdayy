@@ -30,6 +30,7 @@ Doomsdayy/
 # Notes
 . your ticked films are not saved, so they reset when you refresh the page.
 . i Made this in about 4 and half hour, wiht HTML, CSS wrriten by me, I used Youtube for some checkpoints and the dooms theme, and looked up how to bulild the countdown timmer by Google.
+. small normal things were auto suggestion by vs code too.
 
 # Disclaimer
 
